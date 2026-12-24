@@ -30,7 +30,7 @@
     "@kevingimbel/eleventy-plugin-mermaid": "^2.2.1",
     "@quasibit/eleventy-plugin-sitemap": "^2.2.0",
     "@types/node": "^26.6.6",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "chalk": "4.x",
     "decktape": "^3.17.0",
     "dotenv": "^17.4.2",
